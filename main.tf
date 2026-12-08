@@ -10,7 +10,7 @@ terraform {
 resource "multipass_instance" "ubuntu_server" {
   name   = "server-geosanbox-database"
   image  = "22.04"
-  cpus   = 2
+  cpus   = 1
   memory = "1G"
-  disk   = "10G"
+  disk   = "8G"
 }
